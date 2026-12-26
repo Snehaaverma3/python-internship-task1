@@ -7,4 +7,4 @@ total = sum(int(digit) ** power for digit in digits)
 if total == num:
     print(f"{num} is an Armstrong number.")
 else:
-    print(f"{num} is not an Armstrong number.")[cite: 9]
+    print(f"{num} is not an Armstrong number.")
